@@ -59,272 +59,101 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":7.7,
-    "name:afr_x_preferred":[
-        "Kataloni\u00eb"
-    ],
     "name:amh_x_preferred":[
         "\u1273\u122b\u130e\u1293"
-    ],
-    "name:amh_x_variant":[
-        "\u12ab\u1273\u120e\u1292\u12eb"
-    ],
-    "name:ang_x_preferred":[
-        "Catalonia"
     ],
     "name:ara_x_preferred":[
         "\u0637\u0631\u0627\u063a\u0648\u0646\u0629"
     ],
-    "name:ara_x_variant":[
-        "\u0643\u062a\u0627\u0644\u0648\u0646\u064a\u0627"
-    ],
-    "name:arc_x_preferred":[
-        "\u0729\u071b\u0720\u0718\u0722\u071d\u0710"
-    ],
     "name:arg_x_preferred":[
         "Tarragona"
-    ],
-    "name:arg_x_variant":[
-        "Catalunya"
     ],
     "name:arz_x_preferred":[
         "\u062a\u0627\u0631\u0627\u062c\u0648\u0646\u0627"
     ],
-    "name:arz_x_variant":[
-        "\u0643\u0627\u062a\u0627\u0644\u0648\u0646\u064a\u0627"
-    ],
     "name:ast_x_preferred":[
         "Tarragona"
     ],
-    "name:ast_x_variant":[
-        "Catalu\u00f1a"
-    ],
-    "name:azb_x_preferred":[
-        "\u06a9\u0627\u062a\u0627\u0644\u0648\u0646\u06cc\u0627"
-    ],
     "name:aze_x_preferred":[
         "Tarraqona"
-    ],
-    "name:aze_x_variant":[
-        "Kataloniya"
-    ],
-    "name:bak_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u044f"
-    ],
-    "name:bar_x_preferred":[
-        "Katalonien"
-    ],
-    "name:bcl_x_preferred":[
-        "Katalunya"
     ],
     "name:bel_x_preferred":[
         "\u0413\u043e\u0440\u0430\u0434 \u0422\u0430\u0440\u0430\u0433\u043e\u043d\u0430"
     ],
     "name:bel_x_variant":[
-        "\u0422\u0430\u0440\u0430\u0433\u043e\u043d\u0430",
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0456\u044f"
-    ],
-    "name:ben_x_preferred":[
-        "\u0995\u09be\u09a4\u09be\u09b2\u09cb\u09a8\u09bf\u09af\u09bc\u09be"
-    ],
-    "name:ben_x_variant":[
-        "\u0995\u09be\u09a4\u09be\u09b2\u09c1\u09a8\u09bf\u09af\u09bc\u09be"
-    ],
-    "name:bho_x_preferred":[
-        "\u0915\u0948\u091f\u093e\u0932\u094b\u0928\u093f\u092f\u093e"
-    ],
-    "name:bod_x_preferred":[
-        "\u0f41\u0f7a\u0f0b\u0f4b\u0f0b\u0f63\u0f7c\u0f0b\u0f53\u0fb1\u0f72\u0f0b"
-    ],
-    "name:bos_x_preferred":[
-        "Katalonija"
-    ],
-    "name:bre_x_preferred":[
-        "Katalonia"
+        "\u0422\u0430\u0440\u0430\u0433\u043e\u043d\u0430"
     ],
     "name:bul_x_preferred":[
         "\u0422\u0430\u0440\u0430\u0433\u043e\u043d\u0430"
-    ],
-    "name:bul_x_variant":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u044f"
-    ],
-    "name:bxr_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438"
     ],
     "name:cat_x_preferred":[
         "Tarragona"
     ],
     "name:cat_x_variant":[
-        "Prov\u00edncia de Tarragona",
-        "Catalunya"
-    ],
-    "name:cdo_x_preferred":[
-        "Catalunya"
+        "Prov\u00edncia de Tarragona"
     ],
     "name:ceb_x_preferred":[
         "Tarragona"
     ],
-    "name:ceb_x_variant":[
-        "Catalunya"
-    ],
     "name:ces_x_preferred":[
         "Tarragona"
-    ],
-    "name:ces_x_variant":[
-        "Katal\u00e1nsko"
-    ],
-    "name:che_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438"
-    ],
-    "name:ckb_x_preferred":[
-        "\u06a9\u06d5\u062a\u06d5\u0644\u06c6\u0646\u06cc\u0627"
-    ],
-    "name:cor_x_preferred":[
-        "Kataloni"
-    ],
-    "name:cos_x_preferred":[
-        "Catalunia"
-    ],
-    "name:crh_x_preferred":[
-        "Kataloniya"
-    ],
-    "name:csb_x_preferred":[
-        "Katalo\u0144sk\u00f4"
     ],
     "name:cym_x_preferred":[
         "Tarragona"
     ],
-    "name:cym_x_variant":[
-        "Catalwnia"
-    ],
     "name:dan_x_preferred":[
         "Tarragona"
-    ],
-    "name:dan_x_variant":[
-        "Catalonien"
     ],
     "name:deu_x_preferred":[
         "Tarragona"
     ],
     "name:deu_x_variant":[
-        "Provinz Tarragona",
-        "Autonome Gemeinschaft Katalonien",
-        "Katalonien"
-    ],
-    "name:diq_x_preferred":[
-        "Katalonya"
-    ],
-    "name:dsb_x_preferred":[
-        "Kataloniska"
-    ],
-    "name:egl_x_preferred":[
-        "Catal\u00f9gna"
+        "Provinz Tarragona"
     ],
     "name:ell_x_preferred":[
         "\u03a4\u03b1\u03c1\u03c1\u03b1\u03b3\u03cc\u03bd\u03b1"
-    ],
-    "name:ell_x_variant":[
-        "\u039a\u03b1\u03c4\u03b1\u03bb\u03bf\u03bd\u03af\u03b1"
-    ],
-    "name:eml_x_preferred":[
-        "Catal\u00f9gna"
     ],
     "name:eng_x_preferred":[
         "Tarragona"
     ],
     "name:eng_x_variant":[
-        "Province of Tarragona",
-        "Catalonia"
+        "Province of Tarragona"
     ],
     "name:epo_x_preferred":[
         "Taragono"
     ],
-    "name:epo_x_variant":[
-        "Katalunio"
-    ],
     "name:est_x_preferred":[
         "Tarragona"
-    ],
-    "name:est_x_variant":[
-        "Kataloonia"
     ],
     "name:eus_x_preferred":[
         "Tarragona"
     ],
-    "name:eus_x_variant":[
-        "Katalunia"
-    ],
     "name:ext_x_preferred":[
         "Tarragona"
-    ],
-    "name:ext_x_variant":[
-        "Catalu\u00f1a"
     ],
     "name:fas_x_preferred":[
         "\u062a\u0627\u0631\u0627\u06af\u0648\u0646\u0627"
     ],
-    "name:fas_x_variant":[
-        "\u06a9\u0627\u062a\u0627\u0644\u0648\u0646\u06cc\u0627"
-    ],
     "name:fin_x_preferred":[
         "Tarragona"
-    ],
-    "name:fin_x_variant":[
-        "Katalonia"
     ],
     "name:fra_x_preferred":[
         "Tarragone"
     ],
     "name:fra_x_variant":[
-        "Province de Tarragone",
-        "Catalogne"
-    ],
-    "name:frp_x_preferred":[
-        "Comun\u00f4t\u00e2t \u00f4tonoma de Catalogne"
-    ],
-    "name:frr_x_preferred":[
-        "Kataloonien"
-    ],
-    "name:fry_x_preferred":[
-        "Kataloanje"
+        "Province de Tarragone"
     ],
     "name:gla_x_preferred":[
         "Tarragona"
     ],
-    "name:gla_x_variant":[
-        "Catal\u00f2inia"
-    ],
     "name:gle_x_preferred":[
         "Tarragona"
-    ],
-    "name:gle_x_variant":[
-        "An Chatal\u00f3in"
     ],
     "name:glg_x_preferred":[
         "Tarragona"
     ],
-    "name:glg_x_variant":[
-        "Catalu\u00f1a"
-    ],
-    "name:glv_x_preferred":[
-        "Yn Chataloan"
-    ],
-    "name:grn_x_preferred":[
-        "Katal\u00fa\u00f1a"
-    ],
-    "name:gsw_x_preferred":[
-        "Katalonien"
-    ],
     "name:hak_x_preferred":[
         "Thap-l\u00e0-k\u00f4-na\u030dp"
-    ],
-    "name:hak_x_variant":[
-        "Catalonia"
-    ],
-    "name:hat_x_preferred":[
-        "Kataloy"
-    ],
-    "name:hau_x_preferred":[
-        "Katalunya"
     ],
     "name:hbs_x_preferred":[
         "Tarragona"
@@ -332,473 +161,125 @@
     "name:heb_x_preferred":[
         "\u05d8\u05e8\u05d2\u05d5\u05e0\u05d4"
     ],
-    "name:heb_x_variant":[
-        "\u05e7\u05d8\u05dc\u05d5\u05e0\u05d9\u05d4"
-    ],
-    "name:hin_x_preferred":[
-        "\u0915\u093e\u0924\u093e\u0932\u094b\u0928\u094d\u092f\u093e"
-    ],
     "name:hrv_x_preferred":[
         "Tarragona"
-    ],
-    "name:hrv_x_variant":[
-        "Katalonija"
-    ],
-    "name:hsb_x_preferred":[
-        "Katalanska"
     ],
     "name:hun_x_preferred":[
         "Tarragona"
     ],
-    "name:hun_x_variant":[
-        "Katal\u00f3nia"
-    ],
     "name:hye_x_preferred":[
         "\u054f\u0561\u057c\u0561\u0563\u0578\u0576\u0561"
-    ],
-    "name:hye_x_variant":[
-        "\u053f\u0561\u057f\u0561\u056c\u0578\u0576\u056b\u0561"
-    ],
-    "name:ido_x_preferred":[
-        "Katalunia"
     ],
     "name:ile_x_preferred":[
         "Tarragona"
     ],
-    "name:ile_x_variant":[
-        "Catalonia"
-    ],
-    "name:ina_x_preferred":[
-        "Catalonia"
-    ],
     "name:ind_x_preferred":[
         "Tarragona"
-    ],
-    "name:ind_x_variant":[
-        "Catalunya"
-    ],
-    "name:isl_x_preferred":[
-        "Katal\u00f3n\u00eda"
     ],
     "name:ita_x_preferred":[
         "Tarragona"
     ],
-    "name:ita_x_variant":[
-        "Catalogna"
-    ],
-    "name:jam_x_preferred":[
-        "Kataluonia"
-    ],
-    "name:jav_x_preferred":[
-        "Catalunya"
-    ],
     "name:jpn_x_preferred":[
         "\u30bf\u30e9\u30b4\u30ca"
-    ],
-    "name:jpn_x_variant":[
-        "\u30ab\u30bf\u30eb\u30fc\u30cb\u30e3\u5dde"
     ],
     "name:kaa_x_preferred":[
         "Tarragona"
     ],
-    "name:kaa_x_variant":[
-        "Kataloniya"
-    ],
-    "name:kab_x_preferred":[
-        "Katalunya"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d9\u10d0\u10e2\u10d0\u10da\u10dd\u10dc\u10d8\u10d0"
-    ],
-    "name:kaz_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u044f"
-    ],
-    "name:kir_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u044f"
-    ],
     "name:kor_x_preferred":[
         "\ud0c0\ub77c\uace0\ub098"
-    ],
-    "name:kor_x_variant":[
-        "\uce74\ud0c8\ub8e8\ub0d0 \uc9c0\ubc29",
-        "\uce74\ud0c8\ub8e8\ub0d0"
-    ],
-    "name:krc_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u044f"
-    ],
-    "name:krj_x_preferred":[
-        "Katalunya"
-    ],
-    "name:kur_x_preferred":[
-        "Katalonya"
-    ],
-    "name:kur_x_variant":[
-        "Ketelonya"
-    ],
-    "name:lad_x_preferred":[
-        "Katalunya"
-    ],
-    "name:lao_x_preferred":[
-        "\u0ec1\u0e84\u0ea7\u0ec9\u0e99\u0e81\u0eb2\u0e95\u0eb2\u0ec2\u0ea5\u0e8d"
     ],
     "name:lat_x_preferred":[
         "Tarraco"
     ],
-    "name:lat_x_variant":[
-        "Catalaunia"
-    ],
     "name:lav_x_preferred":[
         "Taragona"
-    ],
-    "name:lav_x_variant":[
-        "Katalonija"
-    ],
-    "name:lfn_x_preferred":[
-        "Catalunia"
-    ],
-    "name:lij_x_preferred":[
-        "Catalogna"
-    ],
-    "name:lim_x_preferred":[
-        "Cataloni\u00eb"
     ],
     "name:lit_x_preferred":[
         "Taragona"
     ],
-    "name:lit_x_variant":[
-        "Katalonija"
-    ],
-    "name:lld_x_preferred":[
-        "Catalonia"
-    ],
-    "name:lmo_x_preferred":[
-        "Catal\u00f2gna"
-    ],
-    "name:ltz_x_preferred":[
-        "Katalounien"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d15\u0d3e\u0d31\u0d4d\u0d31\u0d32\u0d4b\u0d23\u0d3f\u0d2f"
-    ],
-    "name:mar_x_preferred":[
-        "\u0915\u093e\u0924\u093e\u0932\u094b\u0928\u093f\u092f\u093e"
-    ],
     "name:mkd_x_preferred":[
         "\u0422\u0430\u0440\u0430\u0433\u043e\u043d\u0430"
-    ],
-    "name:mkd_x_variant":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u0458\u0430"
-    ],
-    "name:mlg_x_preferred":[
-        "Catalonia"
-    ],
-    "name:mon_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d \u043e\u0440\u043e\u043d"
-    ],
-    "name:mri_x_preferred":[
-        "Catalonia"
-    ],
-    "name:msa_x_preferred":[
-        "Catalonia"
-    ],
-    "name:mwl_x_preferred":[
-        "Catalunha"
-    ],
-    "name:mya_x_preferred":[
-        "\u1000\u1000\u103a\u1010\u101c\u102d\u102f\u1014\u102e\u1038\u101a\u102c\u1038\u1014\u102d\u102f\u1004\u103a\u1004\u1036"
-    ],
-    "name:mzn_x_preferred":[
-        "\u06a9\u0627\u062a\u0627\u0644\u0648\u0646\u0648\u0646"
-    ],
-    "name:nah_x_preferred":[
-        "Catalania"
-    ],
-    "name:nan_x_preferred":[
-        "Catalunya"
-    ],
-    "name:nds_x_preferred":[
-        "Katalonien"
     ],
     "name:nld_x_preferred":[
         "Tarragona"
     ],
-    "name:nld_x_variant":[
-        "Cataloni\u00eb"
-    ],
     "name:nno_x_preferred":[
         "Tarragona"
-    ],
-    "name:nno_x_variant":[
-        "Catalonia"
-    ],
-    "name:nob_x_preferred":[
-        "Catalonia"
     ],
     "name:nor_x_preferred":[
         "Tarragona"
     ],
-    "name:nov_x_preferred":[
-        "Katalunia"
-    ],
-    "name:nrm_x_preferred":[
-        "Catalongne"
-    ],
     "name:oci_x_preferred":[
         "Tarragona"
-    ],
-    "name:oci_x_variant":[
-        "Catalonha"
-    ],
-    "name:olo_x_preferred":[
-        "Katalunii"
-    ],
-    "name:ori_x_preferred":[
-        "\u0b15\u0b47\u0b1f\u0b32\u0b4b\u0b28\u0b3f\u0b06"
     ],
     "name:oss_x_preferred":[
         "\u0422\u0430\u0440\u0440\u0430\u0433\u043e\u043d\u00e6"
     ],
-    "name:oss_x_variant":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438"
-    ],
-    "name:pam_x_preferred":[
-        "Catalonia"
-    ],
-    "name:pan_x_preferred":[
-        "\u0a15\u0a3e\u0a24\u0a3e\u0a32\u0a4b\u0a28\u0a40\u0a06"
-    ],
-    "name:pcd_x_preferred":[
-        "Catalongne"
-    ],
-    "name:pih_x_preferred":[
-        "Cataloniya"
-    ],
-    "name:pms_x_preferred":[
-        "Catal\u00f2gna"
-    ],
     "name:pnb_x_preferred":[
         "\u062a\u0627\u0631\u0627\u06af\u0648\u0646\u0627"
-    ],
-    "name:pnb_x_variant":[
-        "\u06a9\u06cc\u062a\u0644\u0648\u0646\u06cc\u0627"
     ],
     "name:pol_x_preferred":[
         "Tarragona"
     ],
-    "name:pol_x_variant":[
-        "Katalonia"
-    ],
     "name:por_x_preferred":[
         "Tarragona"
-    ],
-    "name:por_x_variant":[
-        "Catalunha"
-    ],
-    "name:pus_x_preferred":[
-        "\u06a9\u0627\u062a\u0627\u0644\u0648\u0646\u06cc\u0627"
     ],
     "name:que_x_preferred":[
         "Tarragona"
     ],
-    "name:que_x_variant":[
-        "Katalunya"
-    ],
-    "name:roh_x_preferred":[
-        "Catalugna"
-    ],
     "name:ron_x_preferred":[
         "Tarragona"
-    ],
-    "name:ron_x_variant":[
-        "Catalonia"
-    ],
-    "name:rup_x_preferred":[
-        "Catalunya"
     ],
     "name:rus_x_preferred":[
         "\u0422\u0430\u0440\u0440\u0430\u0433\u043e\u043d\u0430"
     ],
-    "name:rus_x_variant":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u044f"
-    ],
     "name:san_x_preferred":[
         "\u091f\u093e\u0930\u093e\u0917\u094b\u0928\u093e"
     ],
-    "name:scn_x_preferred":[
-        "Catalugna"
-    ],
     "name:sco_x_preferred":[
         "Tarragona"
-    ],
-    "name:sco_x_variant":[
-        "Catalonie"
-    ],
-    "name:sgs_x_preferred":[
-        "Kataluon\u0117j\u0117"
-    ],
-    "name:sin_x_preferred":[
-        "\u0d9a\u0dd0\u0da7\u0dbd\u0ddd\u0db1\u0dd2\u0dba\u0dcf"
-    ],
-    "name:slk_x_preferred":[
-        "Katal\u00e1nsko"
-    ],
-    "name:slv_x_preferred":[
-        "Katalonija"
-    ],
-    "name:sme_x_preferred":[
-        "Katalonia"
-    ],
-    "name:smo_x_preferred":[
-        "Katalonia"
-    ],
-    "name:sna_x_preferred":[
-        "Katalonya"
-    ],
-    "name:som_x_preferred":[
-        "Katalooniya"
     ],
     "name:spa_x_preferred":[
         "Tarragona"
     ],
     "name:spa_x_variant":[
-        "Provincia de Tarragona",
-        "Catalu\u00f1a"
-    ],
-    "name:sqi_x_preferred":[
-        "Katalonia"
-    ],
-    "name:srd_x_preferred":[
-        "Catalogna"
+        "Provincia de Tarragona"
     ],
     "name:srp_x_preferred":[
         "\u0422\u0430\u0440\u0430\u0433\u043e\u043d\u0430"
     ],
-    "name:srp_x_variant":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u0458\u0430"
-    ],
-    "name:stq_x_preferred":[
-        "Katalonien"
-    ],
-    "name:swa_x_preferred":[
-        "Catalonia"
-    ],
     "name:swe_x_preferred":[
         "Tarragona"
-    ],
-    "name:swe_x_variant":[
-        "Katalonien"
     ],
     "name:szl_x_preferred":[
         "Tarragona"
     ],
-    "name:szl_x_variant":[
-        "Katal\u016f\u0144ijo"
-    ],
     "name:tah_x_preferred":[
         "Tarragona"
-    ],
-    "name:tah_x_variant":[
-        "Tatar\u016bnia"
     ],
     "name:tam_x_preferred":[
         "\u0ba4\u0bbe\u0bb0\u0bbe\u0b95\u0bcb\u0ba3\u0bae\u0bcd"
     ],
-    "name:tam_x_variant":[
-        "\u0b95\u0bbe\u0ba4\u0bcd\u0ba4\u0bb2\u0bcb\u0ba9\u0bbf\u0baf\u0bbe"
-    ],
-    "name:tat_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u044f"
-    ],
-    "name:tgl_x_preferred":[
-        "Catalunya"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e41\u0e04\u0e27\u0e49\u0e19\u0e01\u0e32\u0e15\u0e32\u0e25\u0e38\u0e0d\u0e0d\u0e32"
-    ],
-    "name:tok_x_preferred":[
-        "ma Katala"
-    ],
-    "name:ton_x_preferred":[
-        "Katalonia"
-    ],
-    "name:tuk_x_preferred":[
-        "Kataloni\u00fda"
-    ],
     "name:tur_x_preferred":[
         "Tarragona"
-    ],
-    "name:tur_x_variant":[
-        "Katalonya"
-    ],
-    "name:udm_x_preferred":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0438\u044f"
-    ],
-    "name:uig_x_preferred":[
-        "\u0643\u0627\u062a\u0627\u0644\u0648\u0646\u0649\u064a\u06d5"
     ],
     "name:ukr_x_preferred":[
         "\u0422\u0430\u0440\u0440\u0430\u0433\u043e\u043d\u0430"
     ],
-    "name:ukr_x_variant":[
-        "\u041a\u0430\u0442\u0430\u043b\u043e\u043d\u0456\u044f"
-    ],
     "name:urd_x_preferred":[
         "\u062a\u0627\u0631\u06cc\u06af\u0624\u0646\u0627"
-    ],
-    "name:urd_x_variant":[
-        "\u06a9\u0627\u062a\u0627\u0644\u0648\u0646\u06cc\u0627"
-    ],
-    "name:uzb_x_preferred":[
-        "Kataloniya"
-    ],
-    "name:vec_x_preferred":[
-        "Cate\u0142ogna"
     ],
     "name:vie_x_preferred":[
         "Tarragona"
     ],
-    "name:vie_x_variant":[
-        "Catalunya"
-    ],
-    "name:vls_x_preferred":[
-        "Cataloni\u00eb"
-    ],
     "name:vol_x_preferred":[
         "Tarragona"
-    ],
-    "name:vol_x_variant":[
-        "Katalon\u00e4n"
-    ],
-    "name:vro_x_preferred":[
-        "Kataloonia"
     ],
     "name:war_x_preferred":[
         "Tarragona"
     ],
-    "name:war_x_variant":[
-        "Catalu\u00f1a"
-    ],
-    "name:wln_x_preferred":[
-        "Catalogne"
-    ],
-    "name:wuu_x_preferred":[
-        "\u52a0\u6cf0\u7f57\u5c3c\u4e9a"
-    ],
-    "name:xmf_x_preferred":[
-        "\u10d9\u10d0\u10e2\u10d0\u10da\u10dd\u10dc\u10d8\u10d0"
-    ],
-    "name:yid_x_preferred":[
-        "\u05e7\u05d0\u05d8\u05d0\u05dc\u05d0\u05e0\u05d9\u05e2"
-    ],
-    "name:yue_x_preferred":[
-        "\u52a0\u6cf0\u9686\u5c3c\u4e9e"
-    ],
     "name:zho_x_preferred":[
         "\u5854\u62c9\u6208\u7eb3"
-    ],
-    "name:zho_x_variant":[
-        "\u52a0\u6cf0\u7f57\u5c3c\u4e9a",
-        "\u52a0\u6cf0\u7f85\u5c3c\u4e9e"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"ESP",
@@ -906,10 +387,10 @@
         "gn:id":3108287,
         "gp:id":12602127,
         "hasc:id":"ES.CT",
-        "iso:code":"ES-CT",
-        "iso:id":"ES-CT",
+        "iso:code":"ES-T",
+        "iso:id":"ES-T",
         "unlc:id":"ES-T",
-        "wd:id":"Q5705"
+        "wd:id":"Q98392"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -940,7 +421,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696737215,
+    "wof:lastmodified":1796118275,
     "wof:name":"Tarragona",
     "wof:parent_id":404227379,
     "wof:placetype":"region",

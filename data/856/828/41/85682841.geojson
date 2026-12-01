@@ -635,10 +635,10 @@
         "gn:id":2510910,
         "gp:id":12602104,
         "hasc:id":"ES.AN",
-        "iso:code":"ES-AN",
-        "iso:id":"ES-AN",
+        "iso:code":"ES-SE",
+        "iso:id":"ES-SE",
         "unlc:id":"ES-SE",
-        "wd:id":"Q5783"
+        "wd:id":"Q95088"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -668,7 +668,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696645560,
+    "wof:lastmodified":1796118275,
     "wof:name":"Seville",
     "wof:parent_id":404227361,
     "wof:placetype":"region",

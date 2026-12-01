@@ -52,41 +52,26 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":7.7,
-    "name:amh_x_preferred":[
-        "\u12e8\u126b\u1208\u1295\u1232\u12eb \u1285\u1265\u1228\u1270\u1220\u1265"
-    ],
     "name:ara_x_preferred":[
         "\u0628\u0644\u0646\u0633\u064a\u0629"
-    ],
-    "name:ara_x_variant":[
-        "\u0645\u0646\u0637\u0642\u0629 \u0628\u0644\u0646\u0633\u064a\u0629"
     ],
     "name:arg_x_preferred":[
         "Provincia de Valencia"
     ],
     "name:arg_x_variant":[
-        "Balenzia",
-        "Pa\u00eds Valenci\u00e1n"
-    ],
-    "name:arz_x_preferred":[
-        "\u0645\u0646\u0637\u0642\u0629 \u0641\u0627\u0644\u064a\u0646\u0633\u064a\u0627"
+        "Balenzia"
     ],
     "name:ast_x_preferred":[
         "Provincia de Val\u00e8ncia"
     ],
     "name:ast_x_variant":[
-        "Valencia",
-        "Comunid\u00e1 Valenciana"
-    ],
-    "name:aze_x_preferred":[
-        "Valensiya icmas\u0131"
+        "Valencia"
     ],
     "name:bel_x_preferred":[
         "\u041f\u0440\u0430\u0432\u0456\u043d\u0446\u044b\u044f \u0412\u0430\u043b\u0435\u043d\u0441\u0456\u044f"
     ],
     "name:bel_x_variant":[
-        "\u0412\u0430\u043b\u0435\u043d\u0441\u0456\u044f",
-        "\u0430\u045e\u0442\u0430\u043d\u043e\u043c\u043d\u0430\u044f \u0441\u0443\u043f\u043e\u043b\u044c\u043d\u0430\u0441\u0446\u044c \u0412\u0430\u043b\u0435\u043d\u0441\u0456\u044f"
+        "\u0412\u0430\u043b\u0435\u043d\u0441\u0456\u044f"
     ],
     "name:bos_x_preferred":[
         "Valencia"
@@ -94,38 +79,17 @@
     "name:bre_x_preferred":[
         "Provi\u00f1s Val\u00e8ncia"
     ],
-    "name:bre_x_variant":[
-        "Kumuniezh Val\u00e8ncia"
-    ],
     "name:bul_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u044f"
     ],
     "name:cat_x_preferred":[
         "Prov\u00edncia de Val\u00e8ncia"
     ],
-    "name:cat_x_variant":[
-        "Pa\u00eds Valenci\u00e0"
-    ],
-    "name:ceb_x_preferred":[
-        "Comunitat Valenciana"
-    ],
     "name:ces_x_preferred":[
         "Provincie Valencia"
     ],
-    "name:ces_x_variant":[
-        "Valencijsk\u00e9 spole\u010denstv\u00ed"
-    ],
     "name:che_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0438"
-    ],
-    "name:cor_x_preferred":[
-        "Pow Valensianek"
-    ],
-    "name:cos_x_preferred":[
-        "Cumunit\u00e0 Valenciana"
-    ],
-    "name:crh_x_preferred":[
-        "Valensiya"
     ],
     "name:cym_x_preferred":[
         "Valencia"
@@ -137,28 +101,17 @@
         "Provinz Valencia"
     ],
     "name:deu_x_variant":[
-        "Valencia",
-        "Valencianische Gemeinschaft"
-    ],
-    "name:diq_x_preferred":[
-        "Valensiya"
-    ],
-    "name:ell_x_preferred":[
-        "\u0392\u03b1\u03bb\u03ad\u03bd\u03b8\u03b9\u03b1\u03bd\u03b9\u03ba\u03ae \u03ba\u03bf\u03b9\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1"
+        "Valencia"
     ],
     "name:eng_x_preferred":[
         "Valencia"
     ],
     "name:eng_x_variant":[
         "Province of Valencia",
-        "Valencia/Val\u00e8ncia",
-        "Valencian Community"
+        "Valencia/Val\u00e8ncia"
     ],
     "name:epo_x_preferred":[
         "Valencio"
-    ],
-    "name:epo_x_variant":[
-        "Valencilando"
     ],
     "name:est_x_preferred":[
         "Valencia provints"
@@ -167,11 +120,7 @@
         "Valentziako probintzia"
     ],
     "name:eus_x_variant":[
-        "Valentzia",
-        "Valentziako Erkidegoa"
-    ],
-    "name:ext_x_preferred":[
-        "Comunid\u00e1 Valenciana"
+        "Valentzia"
     ],
     "name:fao_x_preferred":[
         "Valencia"
@@ -179,22 +128,11 @@
     "name:fas_x_preferred":[
         "\u0627\u0633\u062a\u0627\u0646 \u0648\u0627\u0644\u0646\u0633\u06cc\u0627"
     ],
-    "name:fas_x_variant":[
-        "\u0628\u062e\u0634 \u062e\u0648\u062f\u0645\u062e\u062a\u0627\u0631 \u0648\u0627\u0644\u0646\u0633\u06cc\u0627"
-    ],
     "name:fin_x_preferred":[
         "Valencia"
     ],
     "name:fra_x_preferred":[
         "Province de Valence"
-    ],
-    "name:fra_x_variant":[
-        "Valence",
-        "communaut\u00e9 valencienne",
-        "Communaut\u00e9 valencienne"
-    ],
-    "name:frp_x_preferred":[
-        "Comun\u00f4t\u00e2t \u00f4tonoma de Valence"
     ],
     "name:frr_x_preferred":[
         "Valencia"
@@ -205,44 +143,14 @@
     "name:gla_x_preferred":[
         "Valencia"
     ],
-    "name:gla_x_variant":[
-        "Co-chomann Val\u00e8ncia"
-    ],
-    "name:gle_x_preferred":[
-        "Comhphobal Valencia"
-    ],
     "name:glg_x_preferred":[
         "Provincia de Valencia"
-    ],
-    "name:glg_x_variant":[
-        "Comunidade Valenciana"
-    ],
-    "name:glv_x_preferred":[
-        "Boodeeys Valencia"
-    ],
-    "name:guj_x_preferred":[
-        "\u0ab5\u0ac5\u0ab2\u0ac7\u0aa8\u0acd\u0ab6\u0abf\u0aaf\u0abe \u0aa8\u0acb \u0aaa\u0acd\u0ab0\u0aa6\u0ac7\u0ab6"
     ],
     "name:hak_x_preferred":[
         "P\u00e2-l\u00f9n-s\u00ee-\u00e2-s\u00e9n"
     ],
-    "name:hak_x_variant":[
-        "P\u00e2-l\u00f9n-s\u00ee-\u00e2 Chh\u1e73-chh\u1e73-kh\u00ee"
-    ],
-    "name:hat_x_preferred":[
-        "Valence"
-    ],
-    "name:heb_x_preferred":[
-        "\u05d5\u05dc\u05e0\u05e1\u05d9\u05d4"
-    ],
-    "name:hin_x_preferred":[
-        "\u0935\u0948\u0932\u0947\u0902\u0938\u093f\u092f\u093e\u0908 \u0938\u092e\u0941\u0926\u093e\u092f"
-    ],
     "name:hrv_x_preferred":[
         "Valencia"
-    ],
-    "name:hrv_x_variant":[
-        "Valencijska Zajednica"
     ],
     "name:hun_x_preferred":[
         "Valencia"
@@ -253,99 +161,42 @@
     "name:hyw_x_preferred":[
         "\u054e\u0561\u056c\u0565\u0576\u057d\u056b\u0561"
     ],
-    "name:ido_x_preferred":[
-        "Autonoma Regiono di Valencia"
-    ],
-    "name:ile_x_preferred":[
-        "Comunit\u00e9 Valencian"
-    ],
-    "name:ina_x_preferred":[
-        "Communitate Valencian"
-    ],
     "name:ind_x_preferred":[
         "Provinsi Valencia"
     ],
-    "name:ind_x_variant":[
-        "Negeri Valencia"
-    ],
-    "name:isl_x_preferred":[
-        "Valens\u00eda"
-    ],
     "name:ita_x_preferred":[
         "Provincia di Valencia"
-    ],
-    "name:ita_x_variant":[
-        "comunit\u00e0 Valenzana",
-        "Comunit\u00e0 Valenciana"
     ],
     "name:jpn_x_preferred":[
         "\u30d0\u30ec\u30f3\u30b7\u30a2\u770c"
     ],
     "name:jpn_x_variant":[
         "\u30f4\u30a1\u30ec\u30f3\u30b7\u30a2",
-        "\u30d0\u30ec\u30f3\u30b7\u30a2",
-        "\u30d0\u30ec\u30f3\u30b7\u30a2\u5dde"
-    ],
-    "name:kaa_x_preferred":[
-        "Valensiya"
+        "\u30d0\u30ec\u30f3\u30b7\u30a2"
     ],
     "name:kat_x_preferred":[
         "\u10d5\u10d0\u10da\u10d4\u10dc\u10e1\u10d8\u10d8\u10e1 \u10de\u10e0\u10dd\u10d5\u10d8\u10dc\u10ea\u10d8\u10d0"
     ],
-    "name:kat_x_variant":[
-        "\u10d5\u10d0\u10da\u10d4\u10dc\u10e1\u10d8\u10d8\u10e1 \u10d0\u10d5\u10e2\u10dd\u10dc\u10dd\u10db\u10d8\u10e3\u10e0\u10d8 \u10d2\u10d0\u10d4\u10e0\u10d7\u10d8\u10d0\u10dc\u10d4\u10d1\u10d0"
-    ],
     "name:kaz_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u044f"
-    ],
-    "name:kbd_x_preferred":[
-        "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u044d"
     ],
     "name:kor_x_preferred":[
         "\ubc1c\ub80c\uc2dc\uc544 \uc8fc"
     ],
-    "name:kor_x_variant":[
-        "\ubc1c\ub80c\uc2dc\uc544 \uc9c0\ubc29",
-        "\ubc1c\ub80c\uc2dc\uc544\uc8fc"
-    ],
     "name:krc_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u044f"
-    ],
-    "name:krj_x_preferred":[
-        "Komunidad Balensiyanh\u00ebn"
     ],
     "name:kur_x_preferred":[
         "Valencia"
     ],
-    "name:kur_x_variant":[
-        "Welat\u00ea Valensyay\u00ea"
-    ],
     "name:lad_x_preferred":[
         "Provinsia de Valensia"
-    ],
-    "name:lad_x_variant":[
-        "Komunidad Valensiana"
-    ],
-    "name:lao_x_preferred":[
-        "\u0ec1\u0e84\u0ea7\u0ec9\u0e99\u0ea7\u0eb2\u0ea5\u0eb1\u0e87"
     ],
     "name:lat_x_preferred":[
         "Valentia"
     ],
-    "name:lat_x_variant":[
-        "Communitas Valentiana"
-    ],
     "name:lav_x_preferred":[
         "Valensijas province"
-    ],
-    "name:lav_x_variant":[
-        "Valensija"
-    ],
-    "name:lfn_x_preferred":[
-        "Comunia Valensia"
-    ],
-    "name:lij_x_preferred":[
-        "P\u00e0ize Valen\u00e7i\u00e0n"
     ],
     "name:lim_x_preferred":[
         "Valencia"
@@ -353,47 +204,20 @@
     "name:lit_x_preferred":[
         "Valensijos provincija"
     ],
-    "name:lit_x_variant":[
-        "Valensija"
-    ],
-    "name:lld_x_preferred":[
-        "Cumunit\u00e0 Valenciana"
-    ],
-    "name:lmo_x_preferred":[
-        "Comunit\u00e0 Valenziana"
-    ],
     "name:lrc_x_preferred":[
         "\u06a4\u0627\u0644\u0626\u0646\u0633\u06cc\u0627"
     ],
     "name:ltz_x_preferred":[
         "Prov\u00ebnz Valencia"
     ],
-    "name:mar_x_preferred":[
-        "\u0935\u093e\u0932\u0947\u0928\u094d\u0938\u093f\u092f\u093e"
-    ],
     "name:mkd_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u0458\u0430"
-    ],
-    "name:mon_x_preferred":[
-        "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u0439\u043d \u041d\u0438\u0439\u0433\u044d\u043c\u043b\u044d\u0433"
     ],
     "name:msa_x_preferred":[
         "Wilayah Valencia"
     ],
-    "name:msa_x_variant":[
-        "Komuniti Valencia"
-    ],
     "name:mwl_x_preferred":[
         "Bal\u00e9ncia"
-    ],
-    "name:mzn_x_preferred":[
-        "\u0648\u0627\u0644\u0646\u0633\u06cc\u0627"
-    ],
-    "name:nah_x_preferred":[
-        "Cem\u0101xc\u0101y\u014dtl Valencia"
-    ],
-    "name:nan_x_preferred":[
-        "Valencia Si\u0101-l\u00ed"
     ],
     "name:nld_x_preferred":[
         "Valencia"
@@ -401,23 +225,14 @@
     "name:nno_x_preferred":[
         "Provinsen Valencia"
     ],
-    "name:nno_x_variant":[
-        "Regionen Valencia"
-    ],
     "name:nob_x_preferred":[
         "Valencia"
     ],
     "name:nor_x_preferred":[
         "Valencia"
     ],
-    "name:nov_x_preferred":[
-        "Komunie de Valencia"
-    ],
     "name:oci_x_preferred":[
         "Val\u00e9ncia"
-    ],
-    "name:oci_x_variant":[
-        "Pa\u00eds Valencian"
     ],
     "name:oss_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0438"
@@ -425,47 +240,20 @@
     "name:pam_x_preferred":[
         "Valencia"
     ],
-    "name:pms_x_preferred":[
-        "Comunit\u00e0 Valensian-a"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0648\u06cc\u0644\u06cc\u0646\u0633\u06cc\u0627\u0626\u06cc \u0633\u0646\u06af\u062a"
-    ],
     "name:pol_x_preferred":[
         "Walencja"
     ],
     "name:por_x_preferred":[
         "Val\u00eancia"
     ],
-    "name:por_x_variant":[
-        "Comunidade Valenciana"
-    ],
-    "name:que_x_preferred":[
-        "Valencia suyu"
-    ],
     "name:ron_x_preferred":[
         "Provincia Valencia"
-    ],
-    "name:ron_x_variant":[
-        "Comunitatea Valencian\u0103"
     ],
     "name:rus_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u044f"
     ],
-    "name:scn_x_preferred":[
-        "Valenza"
-    ],
     "name:sco_x_preferred":[
         "Province o Valencia"
-    ],
-    "name:sco_x_variant":[
-        "Valencie Commonty"
-    ],
-    "name:slk_x_preferred":[
-        "Valencijsk\u00e9 spolo\u010denstvo"
-    ],
-    "name:slv_x_preferred":[
-        "Valencijska de\u017eela"
     ],
     "name:sme_x_preferred":[
         "Valencia eanangoddi"
@@ -474,20 +262,10 @@
         "Valencia"
     ],
     "name:spa_x_variant":[
-        "Provincia de Valencia",
-        "Comunidad Valenciana"
+        "Provincia de Valencia"
     ],
     "name:sqi_x_preferred":[
         "Provinca Valencia"
-    ],
-    "name:sqi_x_variant":[
-        "Komuniteti i Valencias"
-    ],
-    "name:srd_x_preferred":[
-        "Comunidade Valenciana"
-    ],
-    "name:srp_x_preferred":[
-        "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u0458\u0430\u043d\u0441\u043a\u0430 \u041f\u043e\u043a\u0440\u0430\u0458\u0438\u043d\u0430"
     ],
     "name:swa_x_preferred":[
         "Mkoa wa Valencia"
@@ -495,26 +273,11 @@
     "name:swe_x_preferred":[
         "Valencia"
     ],
-    "name:tam_x_preferred":[
-        "\u0bb5\u0bb3\u0ba9\u0bcd\u0b9a\u0bbf\u0baf\u0bbe\u0ba9\u0bcd \u0bae\u0bbe\u0ba8\u0bbf\u0bb2\u0bae\u0bcd"
-    ],
     "name:tat_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0438\u044f"
     ],
-    "name:tet_x_preferred":[
-        "Komunidade Valensianu"
-    ],
     "name:tgl_x_preferred":[
         "Val\u00e8ncia"
-    ],
-    "name:tgl_x_variant":[
-        "Comunidad Valenciana"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e41\u0e04\u0e27\u0e49\u0e19\u0e1a\u0e32\u0e40\u0e25\u0e19\u0e40\u0e0b\u0e35\u0e22"
-    ],
-    "name:tur_x_preferred":[
-        "Valensiya"
     ],
     "name:ukr_x_preferred":[
         "\u0412\u0430\u043b\u0435\u043d\u0441\u0456\u044f"
@@ -522,17 +285,8 @@
     "name:urd_x_preferred":[
         "\u0635\u0648\u0628\u06c1 \u0628\u0627\u0644\u06cc\u0646\u0633\u06cc\u0627"
     ],
-    "name:urd_x_variant":[
-        "\u0648\u06cc\u0644\u0646\u0633\u06cc\u0627\u0626\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc"
-    ],
-    "name:uzb_x_preferred":[
-        "Valencialar mamlakati"
-    ],
     "name:vec_x_preferred":[
         "Provincia de Va\u0142\u00e8nsia"
-    ],
-    "name:vec_x_variant":[
-        "Comunit\u00e0 Va\u0142ensiana"
     ],
     "name:vie_x_preferred":[
         "Valencia"
@@ -543,29 +297,14 @@
     "name:war_x_preferred":[
         "Probinsya han Valencia"
     ],
-    "name:war_x_variant":[
-        "Comunidad Valenciana"
-    ],
-    "name:wuu_x_preferred":[
-        "\u74e6\u4f26\u897f\u4e9a\u5927\u533a"
-    ],
-    "name:xmf_x_preferred":[
-        "\u10d5\u10d0\u10da\u10d4\u10dc\u10e1\u10d8\u10d0\u10e8 \u10d0\u10d5\u10e2\u10dd\u10dc\u10dd\u10db\u10d8\u10e3\u10e0\u10d8 \u10d2\u10dd\u10d0\u10e0\u10d7\u10dd\u10d8\u10d0\u10dc\u10d0\u10e4\u10d0"
-    ],
     "name:yid_x_preferred":[
         "\u05f0\u05d0\u05b7\u05dc\u05e2\u05e0\u05e6\u05d9\u05e2"
-    ],
-    "name:yue_x_preferred":[
-        "\u83ef\u502b\u897f\u4e9e\u81ea\u6cbb\u5340"
     ],
     "name:zho_min_nan_x_preferred":[
         "Valencia S\u00e9ng"
     ],
     "name:zho_x_preferred":[
         "\u5df4\u502b\u897f\u4e9e\u7701"
-    ],
-    "name:zho_x_variant":[
-        "\u5df4\u502b\u897f\u4e9e\u81ea\u6cbb\u5340"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"ESP",
@@ -668,10 +407,10 @@
         "gn:id":2509951,
         "gp:id":12602139,
         "hasc:id":"ES.VC",
-        "iso:code":"ES-VC",
-        "iso:id":"ES-VC",
+        "iso:code":"ES-V",
+        "iso:id":"ES-V",
         "unlc:id":"ES-V",
-        "wd:id":"Q5720"
+        "wd:id":"Q54939"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -701,7 +440,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696737402,
+    "wof:lastmodified":1796118275,
     "wof:name":"Valencia",
     "wof:parent_id":404227381,
     "wof:placetype":"region",

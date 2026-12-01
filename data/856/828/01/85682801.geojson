@@ -52,468 +52,48 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":7.7,
-    "name:afr_x_preferred":[
-        "Galici\u00eb"
-    ],
-    "name:amh_x_preferred":[
-        "\u130b\u120a\u1235\u12eb"
-    ],
-    "name:ang_x_preferred":[
-        "Galicia"
-    ],
-    "name:ara_x_preferred":[
-        "\u0645\u0646\u0637\u0642\u0629 \u063a\u0627\u0644\u064a\u0633\u064a\u0627"
-    ],
-    "name:ara_x_variant":[
-        "\u0645\u0646\u0637\u0642\u0629 \u062c\u0644\u064a\u0642\u064a\u0629"
-    ],
     "name:arg_x_preferred":[
         "Orense"
-    ],
-    "name:arg_x_variant":[
-        "Galicia"
-    ],
-    "name:arz_x_preferred":[
-        "\u062c\u0627\u0644\u064a\u0633\u064a\u0627"
     ],
     "name:ast_x_preferred":[
         "Orense"
     ],
-    "name:ast_x_variant":[
-        "Galicia"
-    ],
-    "name:azb_x_preferred":[
-        "\u0642\u0627\u0644\u06cc\u0633\u06cc\u0627"
-    ],
-    "name:aze_x_preferred":[
-        "Qalisiya"
-    ],
-    "name:bar_x_preferred":[
-        "Galicien"
-    ],
-    "name:bel_x_preferred":[
-        "\u0413\u0430\u043b\u0456\u0441\u0456\u044f"
-    ],
-    "name:ben_x_preferred":[
-        "\u0997\u09be\u09b2\u09bf\u09a5\u09bf\u09af\u09bc\u09be"
-    ],
-    "name:bos_x_preferred":[
-        "Galicija"
-    ],
-    "name:bre_x_preferred":[
-        "Galiza"
-    ],
-    "name:bul_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438\u044f"
-    ],
     "name:cat_x_preferred":[
         "Prov\u00edncia d'Ourense"
     ],
-    "name:cat_x_variant":[
-        "Gal\u00edcia"
-    ],
-    "name:ceb_x_preferred":[
-        "Galicia"
-    ],
-    "name:ces_x_preferred":[
-        "Galicie"
-    ],
-    "name:che_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438"
-    ],
-    "name:ckb_x_preferred":[
-        "\u06af\u0627\u0644\u06cc\u0633\u06cc\u0627"
-    ],
-    "name:cor_x_preferred":[
-        "Galisi"
-    ],
-    "name:cor_x_variant":[
-        "Galithi"
-    ],
-    "name:cos_x_preferred":[
-        "Galizia"
-    ],
-    "name:crh_x_preferred":[
-        "Galisiya"
-    ],
-    "name:csb_x_preferred":[
-        "Galicia"
-    ],
-    "name:cym_x_preferred":[
-        "Galisia"
-    ],
-    "name:dan_x_preferred":[
-        "Galicien"
-    ],
     "name:deu_x_preferred":[
         "Ourense"
-    ],
-    "name:deu_x_variant":[
-        "Galicien"
-    ],
-    "name:diq_x_preferred":[
-        "Gali\u00e7ya"
-    ],
-    "name:ell_x_preferred":[
-        "\u0393\u03b1\u03bb\u03b9\u03ba\u03af\u03b1"
     ],
     "name:eng_x_preferred":[
         "Ourense"
     ],
     "name:eng_x_variant":[
-        "Province of Ourense",
-        "Galicia"
-    ],
-    "name:epo_x_preferred":[
-        "Galegio"
-    ],
-    "name:est_x_preferred":[
-        "Galicia"
+        "Province of Ourense"
     ],
     "name:eus_x_preferred":[
         "Ourense"
     ],
-    "name:eus_x_variant":[
-        "Galizia"
-    ],
-    "name:ext_x_preferred":[
-        "Galicia"
-    ],
-    "name:fas_x_preferred":[
-        "\u06af\u0627\u0644\u06cc\u0633\u06cc\u0627"
-    ],
-    "name:fin_x_preferred":[
-        "Galicia"
-    ],
     "name:fra_x_preferred":[
         "Ourense"
-    ],
-    "name:fra_x_variant":[
-        "Galice"
-    ],
-    "name:frp_x_preferred":[
-        "Galice"
-    ],
-    "name:frr_x_preferred":[
-        "Galicien"
-    ],
-    "name:fry_x_preferred":[
-        "Galysje"
-    ],
-    "name:gla_x_preferred":[
-        "Galicia"
-    ],
-    "name:gle_x_preferred":[
-        "An Ghail\u00eds"
     ],
     "name:glg_x_preferred":[
         "Ourense"
     ],
     "name:glg_x_variant":[
-        "Provincia de Ourense",
-        "Galicia"
-    ],
-    "name:glv_x_preferred":[
-        "Yn Ghaleesh"
-    ],
-    "name:grn_x_preferred":[
-        "Galicia"
-    ],
-    "name:gsw_x_preferred":[
-        "Galicien"
-    ],
-    "name:hak_x_preferred":[
-        "K\u00e2-li-s\u00ee-\u00e2"
-    ],
-    "name:hat_x_preferred":[
-        "Galisiya"
-    ],
-    "name:heb_x_preferred":[
-        "\u05d2\u05dc\u05d9\u05e1\u05d9\u05d4"
-    ],
-    "name:hin_x_preferred":[
-        "\u0917\u0932\u093f\u0936\u093f\u092f\u093e"
-    ],
-    "name:hrv_x_preferred":[
-        "Galicija"
-    ],
-    "name:hsb_x_preferred":[
-        "Galicija"
-    ],
-    "name:hun_x_preferred":[
-        "Galicia"
-    ],
-    "name:hye_x_preferred":[
-        "\u0533\u0561\u056c\u056b\u057d\u056b\u0561"
-    ],
-    "name:ibo_x_preferred":[
-        "Galisa"
-    ],
-    "name:ido_x_preferred":[
-        "Galisia"
-    ],
-    "name:ile_x_preferred":[
-        "Galicia"
-    ],
-    "name:ina_x_preferred":[
-        "Gallecia"
-    ],
-    "name:ind_x_preferred":[
-        "Galisia"
-    ],
-    "name:isl_x_preferred":[
-        "Galis\u00eda"
-    ],
-    "name:ita_x_preferred":[
-        "Galizia"
-    ],
-    "name:jav_x_preferred":[
-        "Galicia"
+        "Provincia de Ourense"
     ],
     "name:jpn_x_preferred":[
         "\u30aa\u30ec\u30f3\u30bb\uff08\u30aa\u30a6\u30ec\u30f3\u30bb\uff09"
     ],
-    "name:jpn_x_variant":[
-        "\u30ac\u30ea\u30b7\u30a2\u5dde"
-    ],
-    "name:kaa_x_preferred":[
-        "Galisiya"
-    ],
-    "name:kab_x_preferred":[
-        "Galisya"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d2\u10d0\u10da\u10d8\u10e1\u10d8\u10d0"
-    ],
-    "name:kaz_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438\u044f"
-    ],
-    "name:kbd_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438\u044d"
-    ],
-    "name:kir_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438\u044f"
-    ],
-    "name:kor_x_preferred":[
-        "\uac08\ub9ac\uc2dc\uc544 \uc9c0\ubc29"
-    ],
-    "name:krc_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438\u044f"
-    ],
-    "name:krj_x_preferred":[
-        "Galisya"
-    ],
-    "name:kur_x_preferred":[
-        "Gal\u00eesya"
-    ],
-    "name:lad_x_preferred":[
-        "Galizia"
-    ],
-    "name:lat_x_preferred":[
-        "Gallaecia"
-    ],
-    "name:lav_x_preferred":[
-        "Galisija"
-    ],
-    "name:lfn_x_preferred":[
-        "Galisia"
-    ],
-    "name:lij_x_preferred":[
-        "Galissia"
-    ],
-    "name:lij_x_variant":[
-        "Gal\u00ec\u00e7ia"
-    ],
-    "name:lim_x_preferred":[
-        "Galici\u00eb"
-    ],
-    "name:lit_x_preferred":[
-        "Galisija"
-    ],
-    "name:lld_x_preferred":[
-        "Galizia"
-    ],
-    "name:lmo_x_preferred":[
-        "Galissia"
-    ],
-    "name:lrc_x_preferred":[
-        "\u06af\u0627\u0644\u06cc\u0633\u06cc\u0627"
-    ],
-    "name:ltz_x_preferred":[
-        "Galicien"
-    ],
-    "name:mar_x_preferred":[
-        "\u0917\u093e\u0932\u093f\u0938\u093f\u092f\u093e"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0446\u0438\u0458\u0430"
-    ],
-    "name:mkd_x_variant":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438\u0458\u0430"
-    ],
-    "name:mon_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438"
-    ],
-    "name:mri_x_preferred":[
-        "Galicia"
-    ],
-    "name:mrj_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438"
-    ],
-    "name:msa_x_preferred":[
-        "Galicia"
-    ],
-    "name:mwl_x_preferred":[
-        "Gal\u00edzia"
-    ],
-    "name:mzn_x_preferred":[
-        "\u06af\u0627\u0644\u06cc\u0633\u06cc\u0627"
-    ],
-    "name:nah_x_preferred":[
-        "Galicia"
-    ],
-    "name:nan_x_preferred":[
-        "Galicia"
-    ],
-    "name:nld_x_preferred":[
-        "Galici\u00eb"
-    ],
-    "name:nno_x_preferred":[
-        "Galicia i Spania"
-    ],
-    "name:nob_x_preferred":[
-        "Galicia"
-    ],
-    "name:nov_x_preferred":[
-        "Galicia"
-    ],
-    "name:oci_x_preferred":[
-        "Gal\u00edcia"
-    ],
-    "name:oss_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438"
-    ],
-    "name:pam_x_preferred":[
-        "Galicia"
-    ],
-    "name:pms_x_preferred":[
-        "Galissia"
-    ],
-    "name:pnb_x_preferred":[
-        "\u06af\u0627\u0644\u06cc\u06a9\u06cc\u0627"
-    ],
-    "name:pol_x_preferred":[
-        "Galicja"
-    ],
     "name:por_x_preferred":[
         "Ourense"
-    ],
-    "name:por_x_variant":[
-        "Galiza"
-    ],
-    "name:que_x_preferred":[
-        "Galisya"
-    ],
-    "name:ron_x_preferred":[
-        "Galicia"
-    ],
-    "name:rus_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438\u044f"
-    ],
-    "name:scn_x_preferred":[
-        "Galizzia"
-    ],
-    "name:sco_x_preferred":[
-        "Galicie"
-    ],
-    "name:sgs_x_preferred":[
-        "Gal\u0117s\u0117j\u0117"
-    ],
-    "name:slk_x_preferred":[
-        "Gal\u00edcia"
-    ],
-    "name:slv_x_preferred":[
-        "Galicija"
     ],
     "name:spa_x_preferred":[
         "Orense"
     ],
     "name:spa_x_variant":[
         "Provincia de Ourense",
-        "Galicia",
         "Provincia de Orense"
-    ],
-    "name:sqi_x_preferred":[
-        "Galicia"
-    ],
-    "name:srd_x_preferred":[
-        "Galicia"
-    ],
-    "name:srp_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0446\u0438\u0458\u0430"
-    ],
-    "name:stq_x_preferred":[
-        "Galicien"
-    ],
-    "name:swa_x_preferred":[
-        "Galicia"
-    ],
-    "name:swe_x_preferred":[
-        "Galicien"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b95\u0bb2\u0bc0\u0b9a\u0bbf\u0baf\u0bbe"
-    ],
-    "name:tat_x_preferred":[
-        "\u0413\u0430\u043b\u0438\u0441\u0438\u044f"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c17\u0c32\u0c3f\u0c38\u0c3f\u0c2f\u0c3e"
-    ],
-    "name:tgl_x_preferred":[
-        "Galicia"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e41\u0e04\u0e27\u0e49\u0e19\u0e01\u0e32\u0e25\u0e34\u0e40\u0e0b\u0e35\u0e22"
-    ],
-    "name:tok_x_preferred":[
-        "ma Kaliki"
-    ],
-    "name:tur_x_preferred":[
-        "Gali\u00e7ya"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0413\u0430\u043b\u0456\u0441\u0456\u044f"
-    ],
-    "name:urd_x_preferred":[
-        "\u06af\u0627\u0644\u06cc\u0633\u06cc\u0627"
-    ],
-    "name:uzb_x_preferred":[
-        "Galisiya"
-    ],
-    "name:vec_x_preferred":[
-        "Ga\u0142isia"
-    ],
-    "name:vie_x_preferred":[
-        "Galicia"
-    ],
-    "name:vro_x_preferred":[
-        "Galiitsia"
-    ],
-    "name:war_x_preferred":[
-        "Galicia"
-    ],
-    "name:wuu_x_preferred":[
-        "\u52a0\u5229\u897f\u4e9a"
-    ],
-    "name:yid_x_preferred":[
-        "\u05d2\u05d0\u05dc\u05d9\u05e1\u05d9\u05e2"
-    ],
-    "name:yue_x_preferred":[
-        "\u52a0\u5229\u897f\u4e9e"
-    ],
-    "name:zho_x_preferred":[
-        "\u52a0\u5229\u897f\u4e9a"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"ESP",
@@ -614,9 +194,9 @@
         "gn:id":3114964,
         "gp:id":12602132,
         "hasc:id":"ES.GA",
-        "iso:code":"ES-GA",
-        "iso:id":"ES-GA",
-        "wd:id":"Q3908"
+        "iso:code":"ES-OR",
+        "iso:id":"ES-OR",
+        "wd:id":"Q95038"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -646,7 +226,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696642847,
+    "wof:lastmodified":1796118275,
     "wof:name":"Ourense",
     "wof:parent_id":404227385,
     "wof:placetype":"region",

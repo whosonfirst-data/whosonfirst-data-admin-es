@@ -501,10 +501,10 @@
         "gn:id":2510407,
         "gp:id":12602114,
         "hasc:id":"ES.CM",
-        "iso:code":"ES-CM",
-        "iso:id":"ES-CM",
+        "iso:code":"ES-TO",
+        "iso:id":"ES-TO",
         "unlc:id":"ES-TO",
-        "wd:id":"Q5748"
+        "wd:id":"Q54929"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -534,7 +534,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696737350,
+    "wof:lastmodified":1796118275,
     "wof:name":"Toledo",
     "wof:parent_id":404227375,
     "wof:placetype":"region",

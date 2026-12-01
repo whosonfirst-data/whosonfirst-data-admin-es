@@ -38,520 +38,47 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":7.7,
-    "name:afr_x_preferred":[
-        "Kanariese Eilande"
-    ],
-    "name:amh_x_preferred":[
-        "\u12ab\u1293\u122a\u12eb\u1235 \u12f0\u1234\u1276\u127d"
-    ],
-    "name:ang_x_preferred":[
-        "Fortunatus iegland"
-    ],
-    "name:ara_x_preferred":[
-        "\u062c\u0632\u0631 \u0627\u0644\u0643\u0646\u0627\u0631\u064a"
-    ],
     "name:arg_x_preferred":[
         "Tenerife"
-    ],
-    "name:arz_x_preferred":[
-        "\u062c\u0632\u0631 \u0627\u0644\u0643\u0646\u0627\u0631\u0649"
     ],
     "name:ast_x_preferred":[
         "Santa Cruz de Tenerife"
     ],
-    "name:azb_x_preferred":[
-        "\u0642\u0646\u0627\u0631\u06cc \u0622\u062f\u0627\u0644\u0627\u0631\u06cc"
-    ],
-    "name:aze_x_preferred":[
-        "Kanar adalar\u0131"
-    ],
-    "name:bak_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440 \u0443\u0442\u0440\u0430\u0443\u0499\u0430\u0440\u044b"
-    ],
-    "name:bar_x_preferred":[
-        "Kanarische Insln"
-    ],
-    "name:bel_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0441\u043a\u0456\u044f \u0430\u0441\u0442\u0440\u0430\u0432\u044b"
-    ],
-    "name:ben_x_preferred":[
-        "\u0995\u09be\u09a8\u09be\u09b0\u09bf \u09a6\u09cd\u09ac\u09c0\u09aa\u09aa\u09c1\u099e\u09cd\u099c"
-    ],
-    "name:bos_x_preferred":[
-        "Kanarska ostrva"
-    ],
-    "name:bre_x_preferred":[
-        "Kanariez"
-    ],
-    "name:bul_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0441\u043a\u0438 \u043e\u0441\u0442\u0440\u043e\u0432\u0438"
-    ],
-    "name:bxr_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0430\u0439 \u0430\u0440\u0430\u043b\u043d\u0443\u0443\u0434"
-    ],
     "name:cat_x_preferred":[
         "Prov\u00edncia de Santa Cruz de Tenerife"
     ],
-    "name:cat_x_variant":[
-        "illes Can\u00e0ries"
-    ],
-    "name:ceb_x_preferred":[
-        "Canary Islands"
-    ],
-    "name:ces_x_preferred":[
-        "Kan\u00e1rsk\u00e9 ostrovy"
-    ],
-    "name:che_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0430\u043d \u0433\u04c0\u0430\u0439\u0440\u0435\u0448"
-    ],
-    "name:ckb_x_preferred":[
-        "\u062f\u0648\u0648\u0631\u06af\u06d5\u06a9\u0627\u0646\u06cc \u06a9\u06d5\u0646\u0627\u0631\u06cc"
-    ],
-    "name:cor_x_preferred":[
-        "Canarias"
-    ],
-    "name:cos_x_preferred":[
-        "isule Canarie"
-    ],
-    "name:crh_x_preferred":[
-        "Kanar\u0131 adalar"
-    ],
-    "name:cym_x_preferred":[
-        "Yr Ynysoedd Dedwydd"
-    ],
-    "name:dan_x_preferred":[
-        "Kanariske \u00d8er"
-    ],
     "name:deu_x_preferred":[
         "Provinz Santa Cruz de Tenerife"
-    ],
-    "name:deu_x_variant":[
-        "Kanarische Inseln"
-    ],
-    "name:diq_x_preferred":[
-        "Adey\u00ea Kanarya"
-    ],
-    "name:dsb_x_preferred":[
-        "Kanariske kupy"
-    ],
-    "name:ell_x_preferred":[
-        "\u039a\u03b1\u03bd\u03ac\u03c1\u03b9\u03b5\u03c2 \u039d\u03ae\u03c3\u03bf\u03b9"
     ],
     "name:eng_x_preferred":[
         "Santa Cruz de Tenerife"
     ],
     "name:eng_x_variant":[
-        "Province of Santa Cruz de Tenerife",
-        "Canary Islands"
-    ],
-    "name:epo_x_preferred":[
-        "Kanarioj"
-    ],
-    "name:est_x_preferred":[
-        "Kanaari saared"
+        "Province of Santa Cruz de Tenerife"
     ],
     "name:eus_x_preferred":[
         "Tenerifeko Santa Cruz"
     ],
-    "name:eus_x_variant":[
-        "Kanariak"
-    ],
-    "name:ext_x_preferred":[
-        "Can\u00e1rias"
-    ],
-    "name:fao_x_preferred":[
-        "Kanarisku oyggjarnar"
-    ],
-    "name:fas_x_preferred":[
-        "\u062c\u0632\u0627\u06cc\u0631 \u0642\u0646\u0627\u0631\u06cc"
-    ],
-    "name:fin_x_preferred":[
-        "Kanariansaaret"
-    ],
     "name:fra_x_preferred":[
         "Province de Santa Cruz de T\u00e9n\u00e9rife"
-    ],
-    "name:fra_x_variant":[
-        "\u00eeles Canaries"
-    ],
-    "name:frp_x_preferred":[
-        "Canaries"
-    ],
-    "name:frr_x_preferred":[
-        "Kanaaren"
-    ],
-    "name:fry_x_preferred":[
-        "Kanaryske Eilannen"
-    ],
-    "name:gag_x_preferred":[
-        "Kanariya adalar\u0131"
-    ],
-    "name:gcr_x_preferred":[
-        "Zil Kanari"
-    ],
-    "name:gla_x_preferred":[
-        "Na h-Eileanan Can\u00e0rach"
-    ],
-    "name:gle_x_preferred":[
-        "Na hOile\u00e1in Chan\u00e1racha"
     ],
     "name:glg_x_preferred":[
         "Santa Cruz de Tenerife"
     ],
-    "name:glg_x_variant":[
-        "Illas Canarias"
-    ],
-    "name:glv_x_preferred":[
-        "Ny h-Ellanyn Canaaragh"
-    ],
-    "name:gsw_x_preferred":[
-        "Kanarischi Insle"
-    ],
-    "name:guj_x_preferred":[
-        "\u0a95\u0ac7\u0aa8\u0ac7\u0ab0\u0ac0 \u0a86\u0a88\u0ab2\u0ac7\u0aa8\u0acd\u0aa1"
-    ],
-    "name:hak_x_preferred":[
-        "Canaria Khi\u00f9n-t\u00f3"
-    ],
-    "name:hat_x_preferred":[
-        "Canaries"
-    ],
-    "name:hau_x_preferred":[
-        "Canary Islands"
-    ],
-    "name:haw_x_preferred":[
-        "N\u0101 Moku Manu Mele"
-    ],
     "name:heb_x_preferred":[
         "\u05e1\u05e0\u05d8\u05d4 \u05e7\u05e8\u05d5\u05d6 \u05d3\u05d4 \u05d8\u05e0\u05e8\u05d9\u05e3"
     ],
-    "name:heb_x_variant":[
-        "\u05d4\u05d0\u05d9\u05d9\u05dd \u05d4\u05e7\u05e0\u05e8\u05d9\u05d9\u05dd"
-    ],
-    "name:hif_x_preferred":[
-        "Canary Islands"
-    ],
-    "name:hin_x_preferred":[
-        "\u0915\u0948\u0928\u0930\u0940 \u0926\u094d\u0935\u0940\u092a\u0938\u092e\u0942\u0939"
-    ],
-    "name:hrv_x_preferred":[
-        "Kanari"
-    ],
-    "name:hsb_x_preferred":[
-        "Kanariske kupy"
-    ],
-    "name:hun_x_preferred":[
-        "Kan\u00e1ri-szigetek"
-    ],
-    "name:hye_x_preferred":[
-        "\u053f\u0561\u0576\u0561\u0580\u0575\u0561\u0576 \u056f\u0572\u0566\u056b\u0576\u0565\u0580"
-    ],
-    "name:ido_x_preferred":[
-        "Kanarii"
-    ],
-    "name:ile_x_preferred":[
-        "Insules Canarias"
-    ],
-    "name:ina_x_preferred":[
-        "Canarias"
-    ],
-    "name:ind_x_preferred":[
-        "Kepulauan Canaria"
-    ],
-    "name:isl_x_preferred":[
-        "Kanar\u00edeyjar"
-    ],
-    "name:ita_x_preferred":[
-        "isole Canarie"
-    ],
-    "name:jam_x_preferred":[
-        "Kianieri Ailanz"
-    ],
-    "name:jav_x_preferred":[
-        "Kapuloan Canary"
-    ],
     "name:jpn_x_preferred":[
         "\u30b5\u30f3\u30bf\u30fb\u30af\u30eb\u30b9\u30fb\u30c7\u30fb\u30c6\u30cd\u30ea\u30d5\u30a7"
-    ],
-    "name:kab_x_preferred":[
-        "Tigzirin Tiknariyin"
-    ],
-    "name:kan_x_preferred":[
-        "\u0c95\u0cc6\u0ca8\u0cb0\u0cbf \u0ca6\u0ccd\u0cb5\u0cc0\u0caa\u0c97\u0cb3\u0cc1"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d9\u10d0\u10dc\u10d0\u10e0\u10d8\u10e1 \u10d9\u10e3\u10dc\u10eb\u10e3\u10da\u10d4\u10d1\u10d8"
-    ],
-    "name:kaz_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440 \u0430\u0440\u0430\u043b\u0434\u0430\u0440\u044b"
-    ],
-    "name:kbd_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440 \u0445\u044b \u0442\u04c0\u044b\u0433\u0443\u0445\u044d\u0440"
-    ],
-    "name:kir_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0438\u044f \u0430\u0440\u0430\u043b\u0434\u0430\u0440\u044b"
-    ],
-    "name:kor_x_preferred":[
-        "\uce74\ub098\ub9ac\uc544 \uc81c\ub3c4"
-    ],
-    "name:kur_x_preferred":[
-        "Girav\u00ean Qenariy\u00ea"
-    ],
-    "name:lad_x_preferred":[
-        "Kanarias"
-    ],
-    "name:lat_x_preferred":[
-        "Canariae Insulae"
-    ],
-    "name:lav_x_preferred":[
-        "Kan\u0101riju salas"
-    ],
-    "name:lfn_x_preferred":[
-        "Isolas Canario"
-    ],
-    "name:lij_x_preferred":[
-        "Isoe Cana\u00efe"
-    ],
-    "name:lij_x_variant":[
-        "\u00cezoe Can\u00e2ie"
-    ],
-    "name:lim_x_preferred":[
-        "Canarische eilenj"
-    ],
-    "name:lit_x_preferred":[
-        "Kanar\u0173 salos"
-    ],
-    "name:lld_x_preferred":[
-        "Ijules Canaries"
-    ],
-    "name:lrc_x_preferred":[
-        "\u0645\u06cc\u0646\u0627\u06a4\u06d5 \u06cc\u0627 \u0642\u0623\u0646\u0627\u0631\u06cc"
-    ],
-    "name:ltz_x_preferred":[
-        "Kanaresch Inselen"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d15\u0d28\u0d47\u0d31\u0d3f \u0d26\u0d4d\u0d35\u0d40\u0d2a\u0d41\u0d15\u0d7e"
-    ],
-    "name:mar_x_preferred":[
-        "\u0915\u0945\u0928\u0930\u0940 \u0926\u094d\u0935\u0940\u092a\u0938\u092e\u0942\u0939"
-    ],
-    "name:mkd_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0441\u043a\u0438 \u041e\u0441\u0442\u0440\u043e\u0432\u0438"
-    ],
-    "name:mlg_x_preferred":[
-        "Nosy Kanaria"
-    ],
-    "name:mlt_x_preferred":[
-        "G\u017cejjer Kanarji"
-    ],
-    "name:mon_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u044b\u043d \u0410\u0440\u043b\u0443\u0443\u0434"
-    ],
-    "name:mri_x_preferred":[
-        "Islas Canarias"
-    ],
-    "name:mrj_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440 \u043e\u0448\u043c\u0430\u043e\u0442\u044b\u0432\u043b\u04d3"
-    ],
-    "name:msa_x_preferred":[
-        "Kepulauan Canary"
-    ],
-    "name:mya_x_preferred":[
-        "\u1000\u1014\u1031\u101b\u102e\u1000\u103b\u103d\u1014\u103a\u1038\u1005\u102f"
-    ],
-    "name:mzn_x_preferred":[
-        "\u0642\u0646\u0627\u0631\u06cc \u062c\u0632\u06cc\u0631\u0647\u200c\u0626\u0648\u0646"
-    ],
-    "name:nah_x_preferred":[
-        "Canarias"
-    ],
-    "name:nan_x_preferred":[
-        "Canaria K\u00fbn-t\u00f3"
-    ],
-    "name:nap_x_preferred":[
-        "Isule Canarie"
-    ],
-    "name:nep_x_preferred":[
-        "\u0915\u094d\u092f\u093e\u0928\u0930\u0940 \u0926\u094d\u0935\u093f\u092a"
-    ],
-    "name:nld_x_preferred":[
-        "Canarische Eilanden"
-    ],
-    "name:nno_x_preferred":[
-        "Kanari\u00f8yane"
-    ],
-    "name:nob_x_preferred":[
-        "Kanari\u00f8yene"
-    ],
-    "name:nov_x_preferred":[
-        "Isles Kanarias"
-    ],
-    "name:nso_x_preferred":[
-        "Canary Islands"
-    ],
-    "name:oci_x_preferred":[
-        "Illas Can\u00e0rias"
-    ],
-    "name:oss_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u044b \u0441\u0430\u043a\u044a\u0430\u0434\u00e6\u0445\u0442\u00e6"
-    ],
-    "name:pap_x_preferred":[
-        "Islanan Kanaria"
-    ],
-    "name:pms_x_preferred":[
-        "\u00ccsole Canarie"
-    ],
-    "name:pnb_x_preferred":[
-        "\u06a9\u0646\u0627\u0631\u06cc \u062c\u0632\u06cc\u0631\u06d2"
-    ],
-    "name:pol_x_preferred":[
-        "Wyspy Kanaryjskie"
-    ],
-    "name:por_x_preferred":[
-        "Can\u00e1rias"
-    ],
-    "name:que_x_preferred":[
-        "Kanarya wat'akuna"
-    ],
-    "name:ron_x_preferred":[
-        "Insulele Canare"
-    ],
-    "name:rup_x_preferred":[
-        "Canarias"
-    ],
-    "name:rus_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0441\u043a\u0438\u0435 \u043e\u0441\u0442\u0440\u043e\u0432\u0430"
-    ],
-    "name:sah_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440 \u0430\u0440\u044b\u044b\u043b\u0430\u0440\u0430"
-    ],
-    "name:scn_x_preferred":[
-        "Isuli Canarii"
-    ],
-    "name:sco_x_preferred":[
-        "Canary Islands"
-    ],
-    "name:sgs_x_preferred":[
-        "Kanaru salas"
-    ],
-    "name:shi_x_preferred":[
-        "Tigzirin tiknariyin"
-    ],
-    "name:shn_x_preferred":[
-        "\u1019\u1030\u1087\u1075\u102f\u107c\u103a \u1076\u1085\u107c\u103a\u1087\u107c\u101b\u102e\u1087"
-    ],
-    "name:sin_x_preferred":[
-        "\u0d9a\u0dd0\u0db1\u0dbb\u0dd2 \u0daf\u0dd6\u0db4\u0dad\u0dca"
-    ],
-    "name:slk_x_preferred":[
-        "Kan\u00e1rske ostrovy"
-    ],
-    "name:slv_x_preferred":[
-        "Kanarski otoki"
-    ],
-    "name:sme_x_preferred":[
-        "Kan\u00e1riasullot"
     ],
     "name:spa_x_preferred":[
         "Santa Cruz de Tenerife"
     ],
     "name:spa_x_variant":[
-        "Canarias",
         "Provincia de Santa Cruz de Tenerife"
-    ],
-    "name:sqi_x_preferred":[
-        "Ishujt Kanare"
-    ],
-    "name:srd_x_preferred":[
-        "Isulas Canarias"
-    ],
-    "name:srp_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0441\u043a\u0430 \u043e\u0441\u0442\u0440\u0432\u0430"
-    ],
-    "name:stq_x_preferred":[
-        "Kanariske Ailounde"
-    ],
-    "name:sun_x_preferred":[
-        "Kapuloan Kanaria"
-    ],
-    "name:swa_x_preferred":[
-        "Visiwa vya Kanari"
-    ],
-    "name:swe_x_preferred":[
-        "Kanarie\u00f6arna"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b95\u0bc7\u0ba9\u0bb0\u0bbf \u0ba4\u0bc0\u0bb5\u0bc1\u0b95\u0bb3\u0bcd"
-    ],
-    "name:tat_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440 \u0443\u0442\u0440\u0430\u0443\u043b\u0430\u0440\u044b"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c15\u0c3e\u0c28\u0c30\u0c40 \u0c26\u0c4d\u0c35\u0c40\u0c2a\u0c2e\u0c41\u0c32\u0c41"
-    ],
-    "name:tgl_x_preferred":[
-        "Canarias"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e2b\u0e21\u0e39\u0e48\u0e40\u0e01\u0e32\u0e30\u0e04\u0e30\u0e41\u0e19\u0e23\u0e35"
-    ],
-    "name:tuk_x_preferred":[
-        "Kanar adalary"
-    ],
-    "name:tur_x_preferred":[
-        "Kanarya Adalar\u0131"
-    ],
-    "name:udm_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440 \u0448\u043e\u0440\u043c\u0443\u04f5\u044a\u0451\u0441"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041a\u0430\u043d\u0430\u0440\u0441\u044c\u043a\u0456 \u043e\u0441\u0442\u0440\u043e\u0432\u0438"
     ],
     "name:und_x_variant":[
         "Provincia de Tenerife"
-    ],
-    "name:urd_x_preferred":[
-        "\u062c\u0632\u0627\u0626\u0631 \u06a9\u0646\u0627\u0631\u06cc"
-    ],
-    "name:uzb_x_preferred":[
-        "Kanar orollari"
-    ],
-    "name:vec_x_preferred":[
-        "\u00ccxo\u0142e Canarie"
-    ],
-    "name:vie_x_preferred":[
-        "Qu\u1ea7n \u0111\u1ea3o Canaria"
-    ],
-    "name:war_x_preferred":[
-        "Islas Canarias"
-    ],
-    "name:wln_x_preferred":[
-        "Iyes Canareyes"
-    ],
-    "name:wol_x_preferred":[
-        "Duni Kanaari"
-    ],
-    "name:xho_x_preferred":[
-        "Iziqithi zeCanary"
-    ],
-    "name:xmf_x_preferred":[
-        "\u10d9\u10d0\u10dc\u10d0\u10e0\u10d8\u10e8 \u10d9\u10dd\u10d9\u10d4\u10e4\u10d8"
-    ],
-    "name:yid_x_preferred":[
-        "\u05e7\u05d0\u05e0\u05d0\u05e8\u05d9 \u05d0\u05d9\u05e0\u05d6\u05dc\u05e2\u05df"
-    ],
-    "name:yor_x_preferred":[
-        "\u00c0w\u1ecdn Er\u00e9k\u00f9\u1e63\u00f9 K\u00e1n\u00e1r\u00ec"
-    ],
-    "name:yue_x_preferred":[
-        "\u52a0\u90a3\u5229\u7fa4\u5cf6"
-    ],
-    "name:zho_x_preferred":[
-        "\u52a0\u90a3\u5229\u7fa4\u5c9b"
-    ],
-    "name:zul_x_preferred":[
-        "Iziqhingi iKhaneli"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"ESP",
@@ -652,10 +179,10 @@
         "gn:id":2511173,
         "gp:id":12602109,
         "hasc:id":"ES.CN",
-        "iso:code":"ES-CN",
-        "iso:id":"ES-CN",
+        "iso:code":"ES-TF",
+        "iso:id":"ES-TF",
         "unlc:id":"ES-TF",
-        "wd:id":"Q5813"
+        "wd:id":"Q99976"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -685,7 +212,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696645464,
+    "wof:lastmodified":1796118275,
     "wof:name":"Santa Cruz de Tenerife",
     "wof:parent_id":404227369,
     "wof:placetype":"region",

@@ -52,17 +52,8 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":7.7,
-    "name:ady_x_preferred":[
-        "\u0411\u0430\u0441\u043a \u043a\u044a\u044d\u0440\u0430\u043b\u044b\u0433\u044a\u043e"
-    ],
     "name:afr_x_preferred":[
         "Biskaje"
-    ],
-    "name:amh_x_preferred":[
-        "\u1263\u1235\u12ad \u1200\u1308\u122d"
-    ],
-    "name:ang_x_preferred":[
-        "Wascic Land"
     ],
     "name:ara_x_preferred":[
         "\u0628\u064a\u0633\u0643\u0627\u064a"
@@ -70,82 +61,25 @@
     "name:arg_x_preferred":[
         "Bizcaya"
     ],
-    "name:arg_x_variant":[
-        "Pa\u00eds Vasco"
-    ],
-    "name:arz_x_preferred":[
-        "\u0627\u0642\u0644\u064a\u0645 \u0627\u0644\u0628\u0627\u0633\u0643"
-    ],
-    "name:ast_x_preferred":[
-        "Pa\u00eds Vascu"
-    ],
-    "name:aze_x_preferred":[
-        "Basklar \u00f6lk\u0259si"
-    ],
-    "name:baq_x_variant":[
-        "Euskal Autonomia Erkidegoa"
-    ],
-    "name:bel_x_preferred":[
-        "\u041a\u0440\u0430\u0456\u043d\u0430 \u0411\u0430\u0441\u043a\u0430\u045e"
-    ],
-    "name:bos_x_preferred":[
-        "Baskija"
-    ],
-    "name:bre_x_preferred":[
-        "Kumuniezh Emren Euskadi"
-    ],
-    "name:bul_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u0430 \u0430\u0432\u0442\u043e\u043d\u043e\u043c\u043d\u0430 \u043e\u0431\u043b\u0430\u0441\u0442"
-    ],
     "name:cat_x_preferred":[
         "Prov\u00edncia de Biscaia"
     ],
     "name:cat_x_variant":[
-        "Biscaia",
-        "Comunitat aut\u00f2noma del Pa\u00eds Basc",
-        "Pa\u00eds Basc"
-    ],
-    "name:ces_x_preferred":[
-        "Autonomn\u00ed spole\u010denstv\u00ed Baskicko"
-    ],
-    "name:chv_x_preferred":[
-        "\u0411\u0430\u0441\u043a \u0415\u043d"
-    ],
-    "name:ckb_x_preferred":[
-        "\u06be\u06d5\u0631\u06ce\u0645\u06cc \u0628\u0627\u0633\u06a9"
-    ],
-    "name:cor_x_preferred":[
-        "Kemmynieth Omrewlys Bask"
-    ],
-    "name:crh_x_preferred":[
-        "Basklar Memleket"
+        "Biscaia"
     ],
     "name:cym_x_preferred":[
         "Biskaia"
     ],
-    "name:cym_x_variant":[
-        "Cymuned Ymreolaethol Gwlad y Basg"
-    ],
-    "name:dan_x_preferred":[
-        "Baskerlandet"
-    ],
     "name:deu_x_preferred":[
         "Biscaya"
     ],
-    "name:deu_x_variant":[
-        "Autonome Gemeinschaft Baskenland"
-    ],
     "name:ell_x_preferred":[
         "\u039c\u03c0\u03b9\u03c3\u03ba\u03ac\u03b3\u03b9\u03b1"
-    ],
-    "name:ell_x_variant":[
-        "\u03a7\u03ce\u03c1\u03b1 \u03c4\u03c9\u03bd \u0392\u03ac\u03c3\u03ba\u03c9\u03bd"
     ],
     "name:eng_x_preferred":[
         "Biscay"
     ],
     "name:eng_x_variant":[
-        "Basque Country",
         "Bizkaia",
         "Province of Biscay"
     ],
@@ -161,294 +95,83 @@
     "name:ext_x_preferred":[
         "Viscaya"
     ],
-    "name:ext_x_variant":[
-        "Pa\u00eds Vascu"
-    ],
     "name:fas_x_preferred":[
         "\u0627\u0633\u062a\u0627\u0646 \u0628\u06cc\u0633\u06a9\u0627\u06cc"
-    ],
-    "name:fas_x_variant":[
-        "\u0633\u0631\u0632\u0645\u06cc\u0646 \u0628\u0627\u0633\u06a9"
     ],
     "name:fin_x_preferred":[
         "Biskaja"
     ],
-    "name:fin_x_variant":[
-        "Baskimaa"
-    ],
     "name:fra_x_preferred":[
         "Biscaye"
-    ],
-    "name:fra_x_variant":[
-        "Communaut\u00e9 autonome du Pays basque"
-    ],
-    "name:frp_x_preferred":[
-        "Comun\u00f4t\u00e2t \u00f4tonoma b\u00e2sca"
-    ],
-    "name:frr_x_preferred":[
-        "Autonoom Gemianskap Baskenlun"
-    ],
-    "name:fry_x_preferred":[
-        "Baskenl\u00e2n"
-    ],
-    "name:gla_x_preferred":[
-        "D\u00f9thaich nam Basgach"
-    ],
-    "name:gle_x_preferred":[
-        "T\u00edr na mBascach Theas"
     ],
     "name:glg_x_preferred":[
         "Biscaia"
     ],
-    "name:glg_x_variant":[
-        "Pa\u00eds Vasco"
-    ],
-    "name:glv_x_preferred":[
-        "Yn \u00c7heer Vascagh"
-    ],
-    "name:gsw_x_preferred":[
-        "Autonome Gemeinschaft Baskenland"
-    ],
-    "name:hat_x_preferred":[
-        "Peyi basque"
-    ],
-    "name:haw_x_preferred":[
-        "\u2018\u0100ina Basque"
-    ],
     "name:hbs_x_preferred":[
         "Biskaja"
-    ],
-    "name:heb_x_preferred":[
-        "\u05d7\u05d1\u05dc \u05d4\u05d1\u05e1\u05e7\u05d9\u05dd"
-    ],
-    "name:hin_x_preferred":[
-        "\u092c\u093e\u0938\u094d\u0915 \u092a\u094d\u0930\u0926\u0947\u0936"
     ],
     "name:hrv_x_preferred":[
         "Biskaja"
     ],
-    "name:hrv_x_variant":[
-        "Baskija"
-    ],
-    "name:hsb_x_preferred":[
-        "Baskiska"
-    ],
-    "name:hun_x_preferred":[
-        "Baszkf\u00f6ld"
-    ],
-    "name:hye_x_preferred":[
-        "\u0532\u0561\u057d\u056f\u0565\u0580\u056b \u0565\u0580\u056f\u056b\u0580"
-    ],
-    "name:ido_x_preferred":[
-        "Baskia"
-    ],
-    "name:ile_x_preferred":[
-        "Pais Basc"
-    ],
-    "name:ina_x_preferred":[
-        "Pais Basc"
-    ],
-    "name:ind_x_preferred":[
-        "Pa\u00eds Vasco"
-    ],
-    "name:isl_x_preferred":[
-        "Baskaland"
-    ],
     "name:ita_x_preferred":[
         "Biscaglia"
-    ],
-    "name:ita_x_variant":[
-        "Paesi Baschi"
-    ],
-    "name:jav_x_preferred":[
-        "Pa\u00eds Vasco"
     ],
     "name:jpn_x_preferred":[
         "\u30d3\u30b9\u30ab\u30e4"
     ],
     "name:jpn_x_variant":[
-        "\u30d3\u30b9\u30ab\u30e4\u770c",
-        "\u30d0\u30b9\u30af\u5dde"
+        "\u30d3\u30b9\u30ab\u30e4\u770c"
     ],
     "name:kat_x_preferred":[
         "\u10d1\u10d8\u10e1\u10d9\u10d0\u10d8\u10d0"
     ],
-    "name:kat_x_variant":[
-        "\u10d1\u10d0\u10e1\u10d9\u10d4\u10d7\u10d8"
-    ],
     "name:kaz_x_preferred":[
         "\u0411\u0438\u0441\u043a\u0430\u0439\u044f"
-    ],
-    "name:kaz_x_variant":[
-        "\u0411\u0430\u0441\u043a\u0442\u0430\u0440 \u0435\u043b\u0456"
-    ],
-    "name:kbd_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u0445\u044d\u043c \u044f \u041a\u044a\u044d\u0440\u0430\u043b"
     ],
     "name:kir_x_preferred":[
         "\u0411\u0438\u0441\u043a\u0430\u0439"
     ],
-    "name:kir_x_variant":[
-        "\u0411\u0430\u0441\u043a\u0442\u0430\u0440 \u04e8\u043b\u043a\u04e9\u0441\u04af"
-    ],
     "name:kor_x_preferred":[
         "\ube44\uc2a4\uce74\uc57c \uc8fc"
-    ],
-    "name:kor_x_variant":[
-        "\ubc14\uc2a4\ud06c \uc9c0\ubc29"
-    ],
-    "name:krc_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u043b\u0430\u043d\u044b \u0434\u0436\u0443\u0440\u0442\u0443"
-    ],
-    "name:krj_x_preferred":[
-        "Banwa Basko"
-    ],
-    "name:kur_x_preferred":[
-        "Her\u00eama Otonom a Bask\u00ee"
     ],
     "name:lad_x_preferred":[
         "Provinsia de Vizkaya"
     ],
-    "name:lad_x_variant":[
-        "Pais Basko"
-    ],
     "name:lat_x_preferred":[
         "Biscaia"
-    ],
-    "name:lat_x_variant":[
-        "Vasconia"
     ],
     "name:lav_x_preferred":[
         "Biskajas province"
     ],
-    "name:lav_x_variant":[
-        "Basku Zeme"
-    ],
-    "name:lfn_x_preferred":[
-        "Euscadi"
-    ],
-    "name:lim_x_preferred":[
-        "Baskeland"
-    ],
     "name:lit_x_preferred":[
         "Biskajos provincija"
-    ],
-    "name:lit_x_variant":[
-        "Baskija"
-    ],
-    "name:lld_x_preferred":[
-        "Paesc Basch"
-    ],
-    "name:lrc_x_preferred":[
-        "\u06a4\u0648\u0644\u0627\u062a \u0628\u0627\u0633\u06a9"
-    ],
-    "name:ltz_x_preferred":[
-        "Autonom Gemeinschaft Baskeland"
-    ],
-    "name:lzh_x_preferred":[
-        "\u5df4\u65af\u514b\u81ea\u6cbb\u5340"
-    ],
-    "name:mar_x_preferred":[
-        "\u092a\u093e\u0908\u091c \u092c\u093e\u0938\u094d\u0915\u094b"
-    ],
-    "name:mdf_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u0438\u043c\u0430\u0441\u0442\u043e\u0440"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u0438\u0458\u0430"
-    ],
-    "name:mon_x_preferred":[
-        "\u0411\u0430\u0441\u043a \u043e\u0440\u043e\u043d"
     ],
     "name:msa_x_preferred":[
         "Biscay"
     ],
-    "name:msa_x_variant":[
-        "Negara Basque"
-    ],
-    "name:mzn_x_preferred":[
-        "\u0628\u0627\u0633\u06a9"
-    ],
-    "name:nah_x_preferred":[
-        "Vasconia"
-    ],
-    "name:nan_x_preferred":[
-        "Euskadi"
-    ],
     "name:nld_x_preferred":[
         "Biskaje"
-    ],
-    "name:nld_x_variant":[
-        "Baskenland"
-    ],
-    "name:nno_x_preferred":[
-        "Regionen Baskarland"
-    ],
-    "name:nob_x_preferred":[
-        "Baskerland"
     ],
     "name:oci_x_preferred":[
         "Biscaia"
     ],
-    "name:oss_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u00e6\u0433\u0442\u044b \u0411\u00e6\u0441\u0442\u00e6"
-    ],
     "name:pam_x_preferred":[
         "Biscay"
-    ],
-    "name:pam_x_variant":[
-        "Basque Country"
-    ],
-    "name:pms_x_preferred":[
-        "Pais Basch"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0628\u0627\u0633\u06a9 \u062f\u06cc\u0633"
-    ],
-    "name:pol_x_preferred":[
-        "Kraj Bask\u00f3w"
     ],
     "name:por_x_preferred":[
         "Biscaia"
     ],
-    "name:que_x_preferred":[
-        "Yuskadi"
-    ],
     "name:ron_x_preferred":[
         "Provincia Vizcaya"
-    ],
-    "name:ron_x_variant":[
-        "\u021aara Bascilor"
-    ],
-    "name:rup_x_preferred":[
-        "Euskadi"
     ],
     "name:rus_x_preferred":[
         "\u0411\u0438\u0441\u043a\u0430\u0439\u044f"
     ],
-    "name:rus_x_variant":[
-        "\u0421\u0442\u0440\u0430\u043d\u0430 \u0411\u0430\u0441\u043a\u043e\u0432"
-    ],
-    "name:sah_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u0438\u043b\u0430\u0440 \u0434\u043e\u0439\u0434\u0443\u043b\u0430\u0440\u0430"
-    ],
     "name:scn_x_preferred":[
         "Biscagghia"
     ],
-    "name:scn_x_variant":[
-        "Paisi Baschi"
-    ],
     "name:sco_x_preferred":[
         "Biscay"
-    ],
-    "name:sco_x_variant":[
-        "Basque Kintra"
-    ],
-    "name:slk_x_preferred":[
-        "Baskicko"
-    ],
-    "name:slv_x_preferred":[
-        "Baskija"
     ],
     "name:sme_x_preferred":[
         "Vizcaya eanangoddi"
@@ -461,18 +184,8 @@
     ],
     "name:spa_x_variant":[
         "Bizkaia",
-        "Pa\u00eds Vasco",
         "Se\u00f1or\u00edo de Vizcaya",
         "Provincia de Vizcaya"
-    ],
-    "name:sqi_x_preferred":[
-        "Baskia"
-    ],
-    "name:srd_x_preferred":[
-        "Paisu Bascu"
-    ],
-    "name:srp_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u0438\u0458\u0430"
     ],
     "name:swa_x_preferred":[
         "Mkoa wa Vizcaya"
@@ -480,38 +193,14 @@
     "name:swe_x_preferred":[
         "Biscaya"
     ],
-    "name:swe_x_variant":[
-        "Regionen Baskien"
-    ],
-    "name:tam_x_preferred":[
-        "\u0baa\u0bbe\u0b9a\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba8\u0bbe\u0b9f\u0bc1"
-    ],
-    "name:tat_x_preferred":[
-        "\u0411\u0430\u0441\u043a\u043b\u0430\u0440 \u0418\u043b\u0435"
-    ],
-    "name:tgl_x_preferred":[
-        "Bayang Basko"
-    ],
     "name:tha_x_preferred":[
         "\u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e1a\u0e34\u0e0b\u0e01\u0e32\u0e22\u0e32"
-    ],
-    "name:tha_x_variant":[
-        "\u0e41\u0e04\u0e27\u0e49\u0e19\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e1a\u0e32\u0e2a\u0e01\u0e4c"
-    ],
-    "name:tok_x_preferred":[
-        "ma Esuka"
     ],
     "name:tur_x_preferred":[
         "Biskay"
     ],
-    "name:tur_x_variant":[
-        "Bask B\u00f6lgesi"
-    ],
     "name:ukr_x_preferred":[
         "\u0411\u0456\u0441\u043a\u0430\u0439\u044f"
-    ],
-    "name:ukr_x_variant":[
-        "\u041a\u0440\u0430\u0457\u043d\u0430 \u0411\u0430\u0441\u043a\u0456\u0432"
     ],
     "name:und_x_variant":[
         "Provincia de Bizkaia"
@@ -519,47 +208,11 @@
     "name:urd_x_preferred":[
         "\u0628\u06cc\u0633\u06a9\u0627\u06cc"
     ],
-    "name:urd_x_variant":[
-        "\u0628\u0627\u0633\u06a9 \u0645\u0644\u06a9"
-    ],
-    "name:uzb_x_preferred":[
-        "Basklar mamlakati"
-    ],
-    "name:vec_x_preferred":[
-        "Comunit\u00e0 autonoma dei Paexi Baschi"
-    ],
-    "name:vec_x_variant":[
-        "Paezi Baschi"
-    ],
-    "name:vie_x_preferred":[
-        "X\u1ee9 Basque"
-    ],
-    "name:vls_x_preferred":[
-        "Basknland"
-    ],
-    "name:war_x_preferred":[
-        "Pa\u00eds Vasco"
-    ],
-    "name:wln_x_preferred":[
-        "Euscadeye"
-    ],
-    "name:wuu_x_preferred":[
-        "\u5df4\u65af\u514b\u81ea\u6cbb\u533a"
-    ],
     "name:xmf_x_preferred":[
         "\u10d1\u10d8\u10e1\u10d9\u10d0\u10d8\u10d0\u10e8 \u10de\u10e0\u10dd\u10d5\u10d8\u10dc\u10ea\u10d8\u10d0"
     ],
-    "name:xmf_x_variant":[
-        "\u10d1\u10d0\u10e1\u10d9\u10d4\u10d7\u10d8"
-    ],
-    "name:yue_x_preferred":[
-        "\u5df4\u65af\u514b\u81ea\u6cbb\u5340"
-    ],
     "name:zho_x_preferred":[
         "\u6bd4\u65af\u958b\u7701"
-    ],
-    "name:zho_x_variant":[
-        "\u5df4\u65af\u514b\u81ea\u6cbb\u5340"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"ESP",
@@ -660,9 +313,9 @@
         "gn:id":3104469,
         "gp:id":12602136,
         "hasc:id":"ES.PV",
-        "iso:code":"ES-PV",
-        "iso:id":"ES-PV",
-        "wd:id":"Q3995"
+        "iso:code":"ES-BI",
+        "iso:id":"ES-BI",
+        "wd:id":"Q93366"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -692,7 +345,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696737452,
+    "wof:lastmodified":1796118275,
     "wof:name":"Biscay",
     "wof:parent_id":404227393,
     "wof:placetype":"region",

@@ -543,10 +543,10 @@
         "gn:id":2520610,
         "gp:id":12602129,
         "hasc:id":"ES.EX",
-        "iso:code":"ES-EX",
-        "iso:id":"ES-EX",
+        "iso:code":"ES-CC",
+        "iso:id":"ES-CC",
         "unlc:id":"ES-CC",
-        "wd:id":"Q5777"
+        "wd:id":"Q81977"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -576,7 +576,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696640915,
+    "wof:lastmodified":1796118275,
     "wof:name":"Caceres",
     "wof:parent_id":404227383,
     "wof:placetype":"region",
